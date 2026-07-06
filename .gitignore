@@ -40,6 +40,10 @@ local.properties
 node_modules/
 npm-debug.log
 yarn-error.log
+dist/
+.env
+.env.local
+.vercel
 
 # fastlane
 #
@@ -73,3 +77,9 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+node_modules
+.env
+dist
+build
+.vscode
