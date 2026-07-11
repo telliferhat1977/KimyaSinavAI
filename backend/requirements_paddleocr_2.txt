@@ -1,0 +1,15 @@
+# PaddleOCR 2.x stable versions for Windows
+# These versions are known to work together without the ConvertPirAttribute2RuntimeAttribute error
+
+# PaddlePaddle CPU version (lighter, suitable for development)
+paddlepaddle==2.6.2
+
+# PaddleOCR 2.x stable version
+paddleocr==2.7.3
+
+# PDF processing
+PyMuPDF==1.24.14
+
+# Compatible versions for numpy 1.x (required by opencv-python 4.6.x)
+numpy>=1.21,<2
+opencv-python-headless==4.6.0.66

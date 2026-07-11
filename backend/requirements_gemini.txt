@@ -1,0 +1,8 @@
+# Gemini-based Segmentation Service Requirements
+# No OCR needed - all files are digital PDFs/Word
+
+# PDF processing
+PyMuPDF==1.24.14
+
+# Gemini API
+google-genai>=0.3.0

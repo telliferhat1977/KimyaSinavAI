@@ -1,0 +1,3 @@
+Merhaba, bu bir test dosyasıdır.
+Python dosya işlemleri örneği.
+Tarih: 2026
